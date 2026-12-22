@@ -8,7 +8,8 @@ Flieg mit dem Postfuchs durch die Wolkengärten, sammle Sterne und baue deinen P
 
 1. Öffne den Link oben auf deinem Android-Gerät und bestätige den Import in [Obtainium](https://obtainium.imranr.dev/).
 2. Alternativ öffne in Obtainium **App hinzufügen** und gib `https://github.com/c0nfr0nt/wolkenpost` als Quelle ein.
-3. Behalte deine vorhandene Wolkenpost-Installation. Wenn eine neuere Version verfügbar ist, wähle **Aktualisieren**. Bei gleicher Version reicht es, die App zur Beobachtung hinzuzufügen.
+3. Ziehe die App-Liste einmal nach unten, um nach Updates zu suchen. So wird auch eine zunächst als „Unbekannt“ angezeigte Version abgerufen.
+4. Wenn eine neuere Version verfügbar ist, wähle **Aktualisieren**. Ist die installierte Version bereits aktuell, genügt der einmalige Import.
 
 Deine Spielstände bleiben bei einem regulären Update erhalten. Eine Deinstallation löscht sie.
 
